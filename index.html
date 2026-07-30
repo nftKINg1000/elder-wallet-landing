@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-[#1B0942] overflow-x-hidden">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Primary Meta Tags -->
+    <title>Elder Wallet</title>
+    <meta name="title" content="Elder Wallet" />
+    <meta
+      name="description"
+      content="Elder wallet is an ecosystem of financial products and services that help consumers and businesses manage bitcoin and other blockchain protocols on Runes Network"
+    />
+
+    <!-- External assets -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script src="./assets/js/script.js" defer></script>
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./favicon-16x16.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./apple-touch-icon.png"
+    />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://eder-wallet.xyz" />
+    <meta property="og:title" content="Elder Wallet" />
+    <meta
+      property="og:description"
+      content="Elder wallet is an ecosystem of financial products and services that help consumers and businesses manage bitcoin and other blockchain protocols on Runes Network"
+    />
+    <meta
+      property="og:image"
+      content="https://elder-wallet.vercel.app/assets/images/hero-bg.jpg"
+    />
+    <meta property="og:site_name" content="Elder Wallet" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://eder-wallet.xyz" />
+    <meta property="twitter:title" content="Elder Wallet" />
+    <meta
+      property="twitter:description"
+      content="Elder wallet is an ecosystem of financial products and services that help consumers and businesses manage bitcoin and other blockchain protocols on Runes Network"
+    />
+    <meta
+      property="twitter:image"
+      content="https://elder-wallet.vercel.app/assets/images/hero-bg.jpg"
+    />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Darker Grotesque Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Spline -->
+    <script
+      type="module"
+      src="https://unpkg.com/@splinetool/viewer@1.1.5/build/spline-viewer.js"
+    ></script>
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  </head>
+
+  <body class="font-darker-grotesque text-white overflow-x-hidden">
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 w-full z-50">
+      <div
+        class="container mx-auto w-full flex items-center justify-between gap-8 px-4 py-6 sm:px-8 lg:px-16"
+      >
+        <a
+          href="#"
+          title="Elder Wallet"
+          class="uppercase text-[#D3BEFF] text-xl font-bold flex-1"
+        >
+          Elder Wallet
+        </a>
+
+        <!-- Start: Social Icons -->
+        <div class="md:flex items-center justify-center gap-10 hidden flex-1">
+          <!-- Twitter -->
+          <a
+            title="Twitter"
+            class="hover:scale-110 transition-all"
+            href="https://twitter.com"
+            target="_blank"
+            rel="noreferrer noopener"
+            ><i class="w-14 h-14"
+              ><svg
+                width="30"
+                height="30"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M19.25 13.1173L26.621 4.7334H24.8743L18.4741 12.0131L13.3622 4.7334H7.46631L15.1964 15.7415L7.46631 24.5334H9.2131L15.9719 16.8458L21.3704 24.5334H27.2663L19.25 13.1173ZM16.8575 15.8385L16.0743 14.7424L9.84249 6.02007H12.5255L17.5546 13.0592L18.3378 14.1554L24.8751 23.3052H22.1922L16.8575 15.8385Z"
+                  fill="#D3BEFF"
+                />
+                <path
+                  d="M22.4998 23.8004L9.8498 6.20039L9.2998 5.65039H13.1498L25.2498 23.8004H22.4998Z"
+                  fill="#D3BEFF"
+                />
+                <path
+                  d="M22.5008 23.8004L9.85078 6.20039L9.30078 5.65039H13.1508L25.2508 23.8004H22.5008Z"
+                  fill="#D3BEFF"
+                />
+              </svg> </i
+          ></a>
+
+          <!-- Telegram -->
+          <a
+            title="Telegram"
+            class="hover:scale-110 transition-all"
+            href="https://telegram.org"
+            target="_blank"
+            rel="noreferrer noopener"
+            ><i class="w-14 h-14"
+              ><svg
+                width="30"
+                height="30"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M12.4174 18.1817L12.0204 23.7659C12.5884 23.7659 12.8344 23.5219 13.1294 23.2288L15.7925 20.6838L21.3106 24.7249C22.3226 25.2889 23.0357 24.9919 23.3087 23.7939L26.9308 6.82145L26.9318 6.82045C27.2528 5.32441 26.3907 4.7394 25.4047 5.10641L4.1142 13.2576C2.66117 13.8216 2.68317 14.6316 3.8672 14.9986L9.31033 16.6917L21.9536 8.7805C22.5486 8.38649 23.0897 8.60449 22.6446 8.9985L12.4174 18.1817Z"
+                  fill="#D3BEFF"
+                />
+              </svg> </i
+          ></a>
+
+          <!-- Medium -->
+          <a
+            title="Medium"
+            class="hover:scale-110 transition-all"
+            href="https://medium.com/"
+            target="_blank"
+            rel="noreferrer noopener"
+            ><i class="w-14 h-14"
+              ><svg
+                width="30"
+                height="30"
+                viewBox="0 0 30 30"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g clip-path="url(#clip0_43_48)">
+                  <path
+                    d="M13.5025 22.2125C13.6179 22.2127 13.7321 22.2356 13.8387 22.2799C13.9452 22.3242 14.042 22.3891 14.1235 22.4708C14.205 22.5525 14.2696 22.6495 14.3136 22.7561C14.3576 22.8628 14.3802 22.9771 14.38 23.0925C14.3798 23.2079 14.357 23.3222 14.3126 23.4287C14.2683 23.5353 14.2035 23.632 14.1217 23.7135C14.04 23.795 13.9431 23.8596 13.8364 23.9036C13.7297 23.9476 13.6154 23.9702 13.5 23.97C13.2669 23.9697 13.0436 23.8768 12.879 23.7118C12.7144 23.5467 12.6222 23.3231 12.6225 23.09C12.6228 22.857 12.7157 22.6336 12.8808 22.469C13.0458 22.3045 13.2694 22.2122 13.5025 22.2125ZM27.2825 16.7788C27.1671 16.7787 27.0529 16.7559 26.9463 16.7116C26.8397 16.6674 26.7429 16.6026 26.6613 16.5209C26.5798 16.4393 26.5151 16.3424 26.471 16.2357C26.4269 16.1291 26.4043 16.0148 26.4044 15.8994C26.4045 15.784 26.4273 15.6697 26.4715 15.5632C26.5157 15.4566 26.5805 15.3597 26.6622 15.2782C26.7439 15.1967 26.8408 15.132 26.9474 15.0879C27.0541 15.0438 27.1684 15.0212 27.2838 15.0213C27.5168 15.0214 27.7403 15.1142 27.9049 15.2791C28.0696 15.444 28.162 15.6676 28.1619 15.9006C28.1617 16.1337 28.069 16.3572 27.9041 16.5218C27.7391 16.6865 27.5156 16.7789 27.2825 16.7788ZM27.2825 13.1838C26.562 13.1844 25.8712 13.471 25.3617 13.9804C24.8522 14.4899 24.5657 15.1807 24.565 15.9013C24.565 16.1925 24.6138 16.4825 24.7088 16.765L15.7325 21.5438C15.4836 21.1824 15.1506 20.8869 14.7621 20.6829C14.3736 20.4788 13.9413 20.3723 13.5025 20.3725C12.4663 20.3725 11.5225 20.9663 11.065 21.8925L3.00126 17.64C2.14876 17.1925 1.51126 15.79 1.57876 14.5125C1.61376 13.8463 1.84376 13.3288 2.19501 13.1288C2.41751 13.0038 2.68501 13.0138 2.97001 13.1625L3.02251 13.1913C5.16001 14.3163 12.1525 18 12.4475 18.1363C12.9013 18.3475 13.1538 18.4325 13.9288 18.065L28.3838 10.5475C28.5963 10.4675 28.8438 10.2638 28.8438 9.95502C28.8438 9.52752 28.4013 9.35877 28.4 9.35877C27.5775 8.96502 26.3138 8.37377 25.0813 7.79627C22.4463 6.56252 19.46 5.16502 18.1488 4.47752C17.0163 3.88502 16.105 4.38502 15.9425 4.48502L15.6275 4.64127C9.72501 7.56002 1.82501 11.4725 1.37501 11.7463C0.571258 12.2363 0.0725075 13.2125 0.00750754 14.4238C-0.0924925 16.345 0.886258 18.3488 2.28751 19.0825L10.815 23.48C10.9089 24.126 11.2322 24.7166 11.7256 25.1439C12.219 25.5713 12.8497 25.8068 13.5025 25.8075C14.2154 25.8063 14.8994 25.5254 15.4073 25.0252C15.9153 24.5249 16.2066 23.8453 16.2188 23.1325L25.6113 18.0413C26.0863 18.4138 26.6775 18.6175 27.2825 18.6175C28.003 18.6169 28.6939 18.3303 29.2033 17.8209C29.7128 17.3114 29.9993 16.6205 30 15.9C29.9993 15.1795 29.7128 14.4887 29.2033 13.9792C28.6939 13.4697 28.003 13.1832 27.2825 13.1825"
+                    fill="#D3BEFF"
+                  />
+                </g>
+                <defs>
+                  <clipPath id="clip0_43_48">
+                    <rect width="30" height="30" fill="white" />
+                  </clipPath>
+                </defs>
+              </svg> </i
+          ></a>
+        </div>
+        <!-- End: Social Icons -->
+
+        <!-- Start: Hamburger -->
+        <div class="flex-1 text-right">
+          <button title="Menu" type="button" id="menu-button">
+            <svg
+              width="80"
+              height="46"
+              viewBox="0 0 80 46"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect width="80" height="46" rx="23" fill="#D3BEFF" />
+              <rect x="29" y="12.5" width="22" height="2" rx="1" fill="white" />
+              <rect x="21" y="21.5" width="30" height="2" rx="1" fill="white" />
+              <rect x="35" y="30.5" width="16" height="2" rx="1" fill="white" />
+            </svg>
+          </button>
+        </div>
+        <!-- End: Hamburger -->
+      </div>
+    </nav>
+
+    <!-- Hidden Menu -->
+    <div
+      id="mobile-navbar"
+      class="fixed grid place-items-center top-0 left-0 w-full h-full bg-[#1B0942]/95 backdrop-blur z-50 transform -translate-y-full overflow-y-auto transition-transform duration-300 ease-in-out"
+    >
+      <button
+        id="close-button"
+        type="button"
+        class="absolute top-8 right-8 text-4xl"
+      >
+        X
+      </button>
+      <ul
+        class="flex flex-col gap-12 p-8 text-center text-3xl lg:text-5xl font-inter font-semibold"
+      >
+        <li>
+          <a
+            href="#about"
+            title="About"
+            class="hover:text-cyan-500 transition-colors"
+            >About</a
+          >
+        </li>
+        <li>
+          <a
+            href="#tokenomics"
+            title="Tokenomics"
+            class="hover:text-cyan-500 transition-colors"
+            >Tokenomics</a
+          >
+        </li>
+        <li>
+          <a href="#" title="Docs" class="hover:text-cyan-500 transition-colors"
+            >Docs</a
+          >
+        </li>
+        <li>
+          <a
+            href="#backers"
+            title="Backers"
+            class="hover:text-cyan-500 transition-colors"
+            >Backers</a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section
+      class="relative bg-hero-bg bg-cover bg-bottom flex flex-col items-center justify-center min-h-[100dvh] rounded-b-[3rem] lg:rounded-b-[7rem] overflow-hidden"
+    >
+      <!-- Background Overlay -->
+      <div class="absolute inset-0 bg-[#190641]/75 z-0"></div>
+
+      <div
+        class="container mx-auto text-center grid gap-8 pt-40 sm:pt-32"
+        data-aos="zoom-out"
+      >
+        <div class="flex gap-8 items-center justify-center z-20">
+          <h1 class="flex flex-col sm:flex-row flex-wrap gap-6 items-center">
+            <img
+              src="./assets/images/elder-wallet-logo.svg"
+              alt=""
+              class="w-16 lg:w-24 h-auto inline-block mx-auto sm:pt-4"
+            /><span class="font-extrabold text-7xl sm:text-9xl uppercase"
+              >Elder Wallet</span
+            >
+          </h1>
+        </div>
+        <p class="font-semibold text-5xl sm:text-6xl z-20">
+          Bitcoin meets runes
+        </p>
+      </div>
+
+      <!-- 3D Wallet -->
+      <!-- <iframe
+        title="Wallet Animation"
+        src="https://my.spline.design/walletcopycopy-f6e6b4d6d5b87e2a92367f70c2d01778/"
+        frameborder="0"
+        width="100%"
+        height="500px"
+        class="pt-10 z-10 relative"
+      ></iframe> -->
+
+      <!-- <div class="pt-10 pb-14 z-10 relative w-full">
+        <iframe
+          title="Wallet Animation"
+          src="https://my.spline.design/walletcopy-c49b245382db53f8e1028f7fa21b84cb/"
+          frameborder="0"
+          width="100%"
+          height="500px"
+        ></iframe>
+      </div> -->
+
+      <div class="relative z-20 pb-14 w-full" data-aos="zoom-in">
+        <img
+          src="./assets/images/3D-wallet.gif"
+          alt="3D Wallet Gif"
+          class="w-auto h-auto max-w-full mx-auto"
+        />
+      </div>
+
+      <!-- Arrow Down Icon -->
+      <a title="Scroll down" href="#about">
+        <div class="z-40 absolute bottom-20 left-4 animate-bounce">
+          <svg
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            width="inherit"
+            height="inherit"
+            viewBox="0 0 25 17"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-10 sm:w-12 mx-auto rotate-90"
+          >
+            <path
+              d="M24.249 8.526C19.0329 6.49941 17.7792 4.55448 16.7408 0.5"
+              stroke="#e8e5e3"
+              fill="none"
+            ></path>
+            <path
+              d="M24.25 8.40967C19.0339 10.4363 17.7802 12.3812 16.7418 16.4357"
+              stroke="#e8e5e3"
+              fill="none"
+            ></path>
+            <path
+              d="M23.7261 8.44495L0.393762 8.44495"
+              stroke="#e8e5e3"
+              fill="none"
+            ></path>
+          </svg>
+        </div>
+      </a>
+    </section>
+
+    <!-- Start: About -->
+    <section class="pt-40 pb-20 relative px-4 sm:px-8 lg:px-16" id="about">
+      <!-- Shadow -->
+      <div
+        class="absolute top-1/4 left-0 right-0 bottom-0 mx-auto h-[250px] w-[400px] bg-blur-bg/50 -z-10 rounded-full blur-[200px]"
+      ></div>
+      <!-- Start: Purple Overlay -->
+      <div
+        class="overflow-hidden absolute top-0 right-0 mx-auto h-[400px] w-[400px] z-10 blur-[150px]"
+      >
+        <div
+          class="bg-purple-900/70 rounded-full w-full h-full translate-x-1/2"
+        ></div>
+      </div>
+      <!-- End: Purple Overlay -->
+
+      <div
+        class="flex flex-col sm:flex-row items-center justify-between gap-8 relative container mx-auto text-white/70 z-20"
+      >
+        <div class="flex-1" data-aos="fade-right">
+          <img
+            src="./assets/images/wallet-screenshot.svg"
+            alt=""
+            class="max-w-full"
+          />
+        </div>
+
+        <div class="flex-1" data-aos="fade-left">
+          <div class="w-fit mx-auto grid gap-6">
+            <div class="">
+              <img
+                src="./assets/images/about-section-pattern.svg"
+                alt=""
+                class="w-20 sm:w-36"
+              />
+            </div>
+            <h3 class="text-3xl sm:text-4xl font-semibold text-white">
+              Elder Wallet
+            </h3>
+            <p
+              class="text-2xl sm:text-3xl leading-normal font-medium max-w-md text-white/70"
+            >
+              Elder wallet is an ecosystem of financial products and services
+              that help consumers and businesses manage bitcoin and other
+              blockchain protocols on Runes Network
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End: About -->
+
+    <!-- Start: Browser Extension Details -->
+    <section class="py-36 relative px-4 sm:px-8 lg:px-16" id="extension">
+      <div class="absolute right-0 top-0 blur-[8px]">
+        <img
+          src="./assets/images/zig-zag-horizontal.svg"
+          alt=""
+          class="w-52 sm:w-72"
+        />
+      </div>
+
+      <!-- Shadows -->
+      <div
+        class="absolute top-1/4 left-0 h-[200px] w-[200px] bg-blur-bg/50 -z-10 rounded-full blur-[200px]"
+      ></div>
+      <div
+        class="overflow-hidden absolute top-1/4 right-0 mx-auto h-[300px] w-[300px] -z-10 blur-[150px]"
+      >
+        <div
+          class="bg-purple-900/70 rounded-full w-full h-full translate-x-1/2"
+        ></div>
+      </div>
+
+      <div
+        class="flex flex-col sm:flex-row items-start justify-between gap-8 relative container mx-auto text-white z-20"
+      >
+        <div class="flex-1" data-aos="fade-right">
+          <div class="w-fit flex items-center gap-4">
+            <img src="./assets/images/zig-zag-vertical.svg" alt="" />
+            <p class="text-2xl sm:text-3xl leading-normal font-medium max-w-md">
+              Elder Wallet is a browser extension that is always on. Easily
+              manage your Bitcoin and all other protocols on Runes network while
+              browsing the internet.
+            </p>
+          </div>
+        </div>
+
+        <!-- Icons -->
+        <div class="flex-1" data-aos="fade-up">
+          <div class="flex gap-10 items-center p-4 justify-end">
+            <div
+              class="hover:scale-110 transition-all ease-in-out transform bg-[#00453a] w-20 h-20 rounded-3xl grid place-items-center p-4"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth="{1.5}"
+                stroke="white"
+                className="w-6 h-6"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M14.25 6.087c0-.355.186-.676.401-.959.221-.29.349-.634.349-1.003 0-1.036-1.007-1.875-2.25-1.875s-2.25.84-2.25 1.875c0 .369.128.713.349 1.003.215.283.401.604.401.959v0a.64.64 0 0 1-.657.643 48.39 48.39 0 0 1-4.163-.3c.186 1.613.293 3.25.315 4.907a.656.656 0 0 1-.658.663v0c-.355 0-.676-.186-.959-.401a1.647 1.647 0 0 0-1.003-.349c-1.036 0-1.875 1.007-1.875 2.25s.84 2.25 1.875 2.25c.369 0 .713-.128 1.003-.349.283-.215.604-.401.959-.401v0c.31 0 .555.26.532.57a48.039 48.039 0 0 1-.642 5.056c1.518.19 3.058.309 4.616.354a.64.64 0 0 0 .657-.643v0c0-.355-.186-.676-.401-.959a1.647 1.647 0 0 1-.349-1.003c0-1.035 1.008-1.875 2.25-1.875 1.243 0 2.25.84 2.25 1.875 0 .369-.128.713-.349 1.003-.215.283-.4.604-.4.959v0c0 .333.277.599.61.58a48.1 48.1 0 0 0 5.427-.63 48.05 48.05 0 0 0 .582-4.717.532.532 0 0 0-.533-.57v0c-.355 0-.676.186-.959.401-.29.221-.634.349-1.003.349-1.035 0-1.875-1.007-1.875-2.25s.84-2.25 1.875-2.25c.37 0 .713.128 1.003.349.283.215.604.401.96.401v0a.656.656 0 0 0 .658-.663 48.422 48.422 0 0 0-.37-5.36c-1.886.342-3.81.574-5.766.689a.578.578 0 0 1-.61-.58v0Z"
+                />
+              </svg>
+            </div>
+            <div
+              class="hover:scale-110 transition-all ease-in-out transform bg-[#00453a] w-20 h-20 rounded-3xl grid place-items-center"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="white"
+                class="w-10 h-10"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.631 8.41m5.96 5.96a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"
+                />
+              </svg>
+            </div>
+            <div
+              class="hover:scale-110 transition-all ease-in-out transform bg-[#00453a] w-20 h-20 rounded-3xl grid place-items-center p-4"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                strokeWidth="{1.5}"
+                stroke="white"
+                className="w-6 h-6"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M3.75 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0 1 3.75 9.375v-4.5ZM3.75 14.625c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5a1.125 1.125 0 0 1-1.125-1.125v-4.5ZM13.5 4.875c0-.621.504-1.125 1.125-1.125h4.5c.621 0 1.125.504 1.125 1.125v4.5c0 .621-.504 1.125-1.125 1.125h-4.5A1.125 1.125 0 0 1 13.5 9.375v-4.5Z"
+                />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  d="M6.75 6.75h.75v.75h-.75v-.75ZM6.75 16.5h.75v.75h-.75v-.75ZM16.5 6.75h.75v.75h-.75v-.75ZM13.5 13.5h.75v.75h-.75v-.75ZM13.5 19.5h.75v.75h-.75v-.75ZM19.5 13.5h.75v.75h-.75v-.75ZM19.5 19.5h.75v.75h-.75v-.75ZM16.5 16.5h.75v.75h-.75v-.75Z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Extension Screenshots -->
+      <div
+        class="pt-36 flex flex-col sm:flex-row gap-4 xl:gap-10 items-center justify-center relative"
+      >
+        <!-- Shadow -->
+        <div
+          class="absolute top-1/2 left-0 right-0 bottom-0 mx-auto h-[250px] w-[500px] bg-blur-bg/50 -z-10 rounded-full blur-[200px]"
+        ></div>
+
+        <!-- Start: Screenshots -->
+        <div class="flex gap-4 xl:gap-10" data-aos="fade-up">
+          <div class="flex-1">
+            <img
+              src="./assets/images/all-transactions-screenshot.svg"
+              alt=""
+              class="max-w-full w-96"
+            />
+          </div>
+          <div class="flex-1">
+            <img
+              src="./assets/images/exchange-screenshot.svg"
+              alt=""
+              class="max-w-full w-96"
+            />
+          </div>
+        </div>
+        <div
+          class="flex flex-row-reverse sm:flex-row gap-4 xl:gap-10"
+          data-aos="fade-up"
+        >
+          <div class="flex-1">
+            <img
+              src="./assets/images/send-screenshot.svg"
+              alt=""
+              class="max-w-full w-96"
+            />
+          </div>
+          <div class="flex-1">
+            <img
+              src="./assets/images/all-transactions.svg"
+              alt=""
+              class="max-w-full w-96"
+            />
+          </div>
+        </div>
+        <!-- End: Screenshots -->
+      </div>
+    </section>
+    <!-- End: Browser Extension Details -->
+
+    <!-- Start: Market Cap -->
+    <section class="relative px-4 sm:px-8 py-36" id="market-cap">
+      <div class="-top-[10%] left-0 absolute">
+        <img
+          src="./assets/images/right-section-pattern.svg"
+          alt=""
+          class="w-32 sm:w-40"
+        />
+      </div>
+
+      <!-- Shadow -->
+      <div
+        class="absolute top-1/4 left-0 right-0 bottom-0 mx-auto h-[250px] w-[400px] bg-blur-bg/50 -z-10 rounded-full blur-[200px]"
+      ></div>
+
+      <div
+        class="absolute top-1/4 right-0 h-[200px] w-[200px] bg-blur-bg/50 -z-10 rounded-full blur-[200px]"
+      ></div>
+
+      <div class="container mx-auto">
+        <div
+          class="flex justify-center max-sm:flex-col md:justify-between gap-4 md:gap-9"
+        >
+          <div class="flex-1" data-aos="fade-up">
+            <img
+              src="./assets/images/brc20-token-graph.svg"
+              alt=""
+              class="max-w-full w-full"
+            />
+          </div>
+          <div class="flex-1" data-aos="fade-up" data-aos-delay="500">
+            <img
+              src="./assets/images/market-cap-graph.svg"
+              alt=""
+              class="max-w-full w-full"
+            />
+          </div>
+          <div class="flex-1" data-aos="fade-up" data-aos-delay="1000">
+            <img
+              src="./assets/images/trading-volume-graph.svg"
+              alt=""
+              class="max-w-full w-full"
+            />
+          </div>
+        </div>
+        <div
+          class="mt-8 max-sm:hidden"
+          data-aos="fade-up"
+          data-aos-delay="1000"
+        >
+          <img
+            src="./assets/images/table-screenshot.svg"
+            alt=""
+            class="w-full"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- End: Market Cap -->
+
+    <!-- Start: Explorer -->
+    <section class="py-36 relative px-4 sm:px-8 lg:px-16" id="explorer">
+      <div class="absolute right-0 top-0 blur-[8px]">
+        <img
+          src="./assets/images/zig-zag-horizontal.svg"
+          alt=""
+          class="w-52 sm:w-72"
+        />
+      </div>
+
+      <!-- Shadow -->
+      <div
+        class="absolute top-1/4 left-0 right-0 bottom-0 mx-auto h-[250px] w-[600px] bg-blur-bg/50 -z-10 rounded-full blur-[200px]"
+      ></div>
+
+      <div
+        class="flex flex-col sm:flex-row-reverse items-center justify-between gap-8 relative container mx-auto text-white/70 z-20"
+      >
+        <!-- Section Image -->
+        <div class="flex-1" data-aos="fade-left">
+          <img
+            src="./assets/images/explorer.svg"
+            alt=""
+            class="max-w-full mx-auto"
+          />
+        </div>
+
+        <!-- Section Text -->
+        <div class="flex-1" data-aos="fade-right">
+          <div class="w-fit mx-auto">
+            <h3 class="text-2xl sm:text-3xl font-semibold text-white">
+              Elder Explorer
+            </h3>
+            <p
+              class="text-2xl sm:text-3xl leading-normal mt-6 font-medium max-w-md"
+            >
+              Search, browse, and vote on RSIC like never before.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End: Explorer -->
+
+    <!-- Start: Explorer II -->
+    <section class="py-36 relative px-4 sm:px-8 lg:px-16" id="tokenomics">
+      <!-- Shadow -->
+      <div
+        class="absolute top-1/4 left-0 right-0 bottom-0 mx-auto h-[250px] w-[600px] bg-blur-bg/50 -z-10 rounded-full blur-[200px]"
+      ></div>
+
+      <div
+        class="flex flex-col sm:flex-row items-center justify-between gap-8 relative container mx-auto text-white/70 z-20"
+      >
+        <!-- Section Image -->
+        <div class="flex-1" data-aos="fade-right">
+          <img
+            src="./assets/images/token.svg"
+            alt=""
+            class="max-w-full mx-auto"
+          />
+        </div>
+
+        <!-- Section Text -->
+        <div class="flex-1" data-aos="fade-left">
+          <div class="w-fit mx-auto">
+            <h3 class="text-2xl sm:text-3xl font-semibold text-white">
+              Token in graphs and diagrams
+            </h3>
+            <p
+              class="text-2xl sm:text-3xl leading-normal mt-6 font-medium max-w-md"
+            >
+              Elder wallet is a Bitcoin explorer dedicated to all transactions
+              on the best blockchain in the world. It is a tool that allows you
+              to explore the Bitcoin blockchain, view the transactions, and the
+              balance of any address.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End: Explorer II -->
+
+    <!-- Start: Sponsors Section -->
+    <section
+      id="backers"
+      class="relative py-36 container mx-auto px-4 sm:px-8 lg:px-16"
+    >
+      <!-- Shadow -->
+      <div
+        class="absolute top-0 right-0 h-[150px] w-[200px] bg-blur-bg/50 -z-10 rounded-full blur-[200px]"
+      ></div>
+      <div
+        class="absolute bottom-0 left-0 h-[150px] w-[200px] bg-blur-bg/50 -z-10 rounded-full blur-[200px]"
+      ></div>
+
+      <div class="flex flex-col lg:flex-row justify-between gap-20">
+        <h2
+          class="uppercase text-3xl sm:text-5xl font-bold whitespace-nowrap xl:pr-36"
+          data-aos="fade-up"
+        >
+          Backed By:
+        </h2>
+
+        <div
+          class="grid grid-cols-2 lg:grid-cols-4 justify-center items-center w-full"
+          data-aos="fade-in"
+        >
+          <div
+            href="#"
+            class="border lg:border-t-0 lg:border-b-0 border-cyan-500/10 h-24 py-5 px-5 flex items-center w-full"
+          >
+            <img
+              src="./assets/images/sentry-labs-logo.svg"
+              alt=""
+              class="object-contain w-full h-full"
+              data-aos="zoom-in"
+            />
+          </div>
+          <div
+            href="#"
+            class="border lg:border-t-0 lg:border-b-0 border-cyan-500/10 h-24 py-8 px-5 flex items-center w-full"
+          >
+            <img
+              src="./assets/images/ordify-logo.svg"
+              alt=""
+              class="object-contain w-full h-full"
+              data-aos="zoom-in"
+            />
+          </div>
+          <div
+            href="#"
+            class="border lg:border-b-0 lg:border-t-0 border-cyan-500/10 h-24 py-5 px-5 flex items-center w-full"
+          >
+            <img
+              src="./assets/images/qu-ventures-logo.svg"
+              alt=""
+              class="object-contain w-full h-full"
+              data-aos="zoom-in"
+            />
+          </div>
+
+          <div
+            href="#"
+            class="border lg:border-b-0 lg:border-t-0 border-cyan-500/10 h-24 py-5 px-10 lg:px-5 flex items-center w-full"
+          >
+            <img
+              src="./assets/images/mexc-ventures-logo.svg"
+              alt=""
+              class="object-contain w-full h-full"
+              data-aos="zoom-in"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End: Sponsors Section -->
+
+    <!-- Start: Footer -->
+    <footer
+      class="mt-40 text-2xl sm:text-3xl font-medium mx-auto"
+      data-aos="fade-in"
+    >
+      <!-- Start: Social Icons -->
+      <div
+        class="flex items-center justify-center gap-10 px-4 sm:px-8 lg:px-10 pb-10"
+      >
+        <!-- Twitter -->
+        <a
+          title="Twitter"
+          class="hover:scale-110 transition-all"
+          href="https://twitter.com"
+          target="_blank"
+          rel="noreferrer noopener"
+          ><i class="w-14 h-14"
+            ><svg
+              width="40"
+              height="40"
+              viewBox="-6 -4 30 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M13.25 9.11735L20.621 0.733398H18.8743L12.4741 8.01306L7.36222 0.733398H1.46631L9.19643 11.7415L1.46631 20.5334H3.2131L9.97191 12.8458L15.3704 20.5334H21.2663L13.2496 9.11735H13.25ZM10.8575 11.8385L10.0743 10.7424L3.84249 2.02007H6.52546L11.5546 9.05924L12.3378 10.1554L18.8751 19.3052H16.1922L10.8575 11.8389V11.8385Z"
+                fill="white"
+              ></path>
+              <path
+                d="M16.4998 19.8004L3.8498 2.20039L3.2998 1.65039H7.1498L19.2498 19.8004H16.4998Z"
+                fill="white"
+              ></path>
+              <path
+                d="M16.5008 19.8004L3.85078 2.20039L3.30078 1.65039H7.15078L19.2508 19.8004H16.5008Z"
+                fill="white"
+              ></path></svg></i
+        ></a>
+
+        <!-- Telegram -->
+        <a
+          title="Telegram"
+          class="hover:scale-110 transition-all"
+          href="https://telegram.org"
+          target="_blank"
+          rel="noreferrer noopener"
+          ><i class="w-14 h-14"
+            ><svg
+              width="40"
+              height="40"
+              viewBox="0 0 30 30"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12.4174 18.1817L12.0204 23.7659C12.5884 23.7659 12.8344 23.5219 13.1294 23.2288L15.7925 20.6838L21.3106 24.7249C22.3226 25.2889 23.0357 24.9919 23.3087 23.7939L26.9308 6.82145L26.9318 6.82045C27.2528 5.32441 26.3907 4.7394 25.4047 5.10641L4.1142 13.2576C2.66117 13.8216 2.68317 14.6316 3.8672 14.9986L9.31033 16.6917L21.9536 8.7805C22.5486 8.38649 23.0897 8.60449 22.6446 8.9985L12.4174 18.1817Z"
+                fill="white"
+              ></path></svg></i
+        ></a>
+
+        <!-- Medium -->
+        <a
+          title="Medium"
+          class="hover:scale-110 transition-all"
+          href="https://medium.com/"
+          target="_blank"
+          rel="noreferrer noopener"
+          ><i class="w-14 h-14"
+            ><svg
+              width="40"
+              height="40"
+              viewBox="0 0 24 24"
+              role="img"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M10.802 17.77a.703.703 0 1 1-.002 1.406.703.703 0 0 1 .002-1.406m11.024-4.347a.703.703 0 1 1 .001-1.406.703.703 0 0 1-.001 1.406m0-2.876a2.176 2.176 0 0 0-2.174 2.174c0 .233.039.465.115.691l-7.181 3.823a2.165 2.165 0 0 0-1.784-.937c-.829 0-1.584.475-1.95 1.216l-6.451-3.402c-.682-.358-1.192-1.48-1.138-2.502.028-.533.212-.947.493-1.107.178-.1.392-.092.62.027l.042.023c1.71.9 7.304 3.847 7.54 3.956.363.169.565.237 1.185-.057l11.564-6.014c.17-.064.368-.227.368-.474 0-.342-.354-.477-.355-.477-.658-.315-1.669-.788-2.655-1.25-2.108-.987-4.497-2.105-5.546-2.655-.906-.474-1.635-.074-1.765.006l-.252.125C7.78 6.048 1.46 9.178 1.1 9.397.457 9.789.058 10.57.006 11.539c-.08 1.537.703 3.14 1.824 3.727l6.822 3.518a2.175 2.175 0 0 0 2.15 1.862 2.177 2.177 0 0 0 2.173-2.14l7.514-4.073c.38.298.853.461 1.337.461A2.176 2.176 0 0 0 24 12.72a2.176 2.176 0 0 0-2.174-2.174"
+                fill="white"
+              ></path></svg></i
+        ></a>
+      </div>
+      <!-- End: Social Icons -->
+
+      <!-- Start: Navigation Links -->
+      <div class="py-14 border-b border-t border-cyan-500/10">
+        <div class="px-4 sm:px-8 lg:px-10 container mx-auto">
+          <div
+            class="w-full flex max-sm:flex-col items-start justify-evenly gap-14"
+          >
+            <div class="flex flex-col gap-6 text-white/60">
+              <p class="text-2xl sm:text-3xl text-cyan-500 font-bold">
+                Products
+              </p>
+              <a href="#about" class="hover:text-white transition-colors"
+                >Elder Wallet</a
+              >
+              <a href="#extension" class="hover:text-white transition-colors"
+                >Elder Swap</a
+              >
+              <a href="#market-cap" class="hover:text-white transition-colors"
+                >Elder Marketcap</a
+              >
+              <a href="#extension" class="hover:text-white transition-colors"
+                >Elder Assistant</a
+              >
+              <a href="#explorer" class="hover:text-white transition-colors"
+                >Elder Explorer</a
+              >
+              <a href="#extension" class="hover:text-white transition-colors"
+                >Elder Starter</a
+              >
+            </div>
+
+            <div class="flex flex-col gap-6 text-white/60">
+              <p class="text-2xl sm:text-3xl text-cyan-500 font-bold">
+                Support
+              </p>
+              <a class="hover:text-white transition-colors" href="#"
+                >Documents</a
+              ><a class="hover:text-white transition-colors" href="#">APIs</a
+              ><a class="hover:text-white transition-colors" href="#"
+                >Listings</a
+              ><a class="hover:text-white transition-colors" href="#"
+                >Contact</a
+              >
+            </div>
+
+            <a
+              href="#"
+              class="text-2xl sm:text-3xl text-cyan-500 font-bold hover:text-white transition-colors"
+              >FAQ</a
+            >
+          </div>
+        </div>
+      </div>
+      <!-- End: Navigation Links -->
+
+      <!-- Start: Copyright -->
+      <div class="py-10">
+        <p class="text-lg sm:text-xl text-white/60 text-center">
+          Copyright ©
+          <script>
+            document.write(new Date().getFullYear());
+          </script>
+          ElderBTC. All rights reserved.
+        </p>
+      </div>
+      <!-- End: Copyright -->
+    </footer>
+    <!-- End: Footer -->
+  </body>
+</html>
